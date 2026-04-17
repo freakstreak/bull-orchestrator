@@ -4,6 +4,10 @@
   "main": "dist/index.js",
   "scripts": {
     "test": "jest",
+    "test:coverage": "jest --coverage",
+    "test:unit": "jest --testPathIgnorePatterns 'test/(orchestrator|retry|rollback-orchestrator|scheduler|state|queue|worker)\\.test\\.ts'",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
     "dev": "ts-node src/index.ts"
   },
   "keywords": [],
